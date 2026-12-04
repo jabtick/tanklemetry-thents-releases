@@ -1,10 +1,10 @@
 {
-  "version": "0.9.1+2",
-  "notes": "### Community\n- Create an account with your email: we send you a code to confirm it.\n- Share a session with friends or everyone, from the Share button in Analyze.\n- Add friends, give kudos and comment on their sessions; open any shared session in Analyze, with every graph.\n- Leaderboards for every track, all time and this month, clockwise and anticlockwise (forward and reverse for stages).\n- Link your TANKlemetry unit with the code from its box: your sessions get the verified badge.\n- Forgot your password? Reset it with a code from your email.\n### Timing\n- The start/finish line is drawn on the map as a real line. Turn it and set its length by hand when the automatic one is off, and see each crossing counted as you adjust it.",
-  "published": "2026-11-25",
+  "version": "0.9.3+4",
+  "notes": "### Track edges (admins)\n- Detect edges, then fix them by hand: click where the edges really are on close-up satellite images at checkpoints round the track, and the edges bend to your clicks.\n- If the server doesn't save the edges, the app now says so.",
+  "published": "2026-12-04",
   "installer": {
-    "url": "https://github.com/jabtick/tanklemetry-thents-releases/releases/download/v0.9.1.2/TANKlemetrySetup-0.9.1.2.exe",
-    "sha256": "fc3eb4c2843b5c7306f245ce2976977e7282965d90618b669575e7f22d78b071",
-    "size": 82637437
+    "url": "https://github.com/jabtick/tanklemetry-thents-releases/releases/download/v0.9.3.4/TANKlemetrySetup-0.9.3.4.exe",
+    "sha256": "a94d7ad26e7e6231a6e8388852669bbb13af69a0797aa0e76ef9af1f767dfe62",
+    "size": 84311366
   }
 }
