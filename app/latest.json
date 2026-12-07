@@ -1,10 +1,10 @@
 {
-  "version": "0.9.3+4",
-  "notes": "### Track edges (admins)\n- Detect edges, then fix them by hand: click where the edges really are on close-up satellite images at checkpoints round the track, and the edges bend to your clicks.\n- If the server doesn't save the edges, the app now says so.",
-  "published": "2026-12-04",
+  "version": "0.9.4+5",
+  "notes": "### Tenths\n- TANKlemetry is now Tenths by TANKlemetry. Your sessions, tracks and settings are all still here.\n- No more activation code: Tenths opens for everyone. Link your unit under Profile with the code from its box.\n### Sharing\n- Share a session with chosen people only, such as your race engineer: only they and you see it, and it stays off leaderboards.\n- Stages driven the other way are shared as reverse runs on the same stage, with their own leaderboard.\n- A share interrupted by a lost connection is cleaned up on the server.\n### Fixes\n- \"Load more\" in the feed no longer skips or repeats sessions after a refresh.\n- A damaged or crafted shared recording can no longer make the app run out of memory.",
+  "published": "2026-12-07",
   "installer": {
-    "url": "https://github.com/jabtick/tanklemetry-thents-releases/releases/download/v0.9.3.4/TANKlemetrySetup-0.9.3.4.exe",
-    "sha256": "a94d7ad26e7e6231a6e8388852669bbb13af69a0797aa0e76ef9af1f767dfe62",
-    "size": 84311366
+    "url": "https://github.com/jabtick/tanklemetry-thents-releases/releases/download/v0.9.4.5/TANKlemetrySetup-0.9.4.5.exe",
+    "sha256": "2b469639282bc3102a9aec6e18756c03dd7de0e339c558934345c471dbdaa2be",
+    "size": 84326575
   }
 }
